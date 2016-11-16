@@ -1,6 +1,6 @@
 #Welcome to the setester wiki!
 
-#Pourquoi setester?
+##Pourquoi setester?
 Débattre, apprendre, changer d'avis.
 
 Vous en avez marre de discuter de sujets simples et de trainer des arguments de mauvaise foi. 
