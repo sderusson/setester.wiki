@@ -6,4 +6,4 @@
 En somme un site autonome qui évolue doucement mais en toute sécurité.
 
 ##Trollage
-La gestion des personnes ou robots malveillants est traité dans une brique technique à part entière, aidé par l'obligation de se connecter pour interagir.
+La gestion des personnes ou robots malveillants est traité dans une brique technique à part entière, aidé par l'obligation de se connecter pour interagir et par l'utilisation des traces de toutes les actions effectuées sur le site.
