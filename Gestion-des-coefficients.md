@@ -6,9 +6,12 @@ Les coefficients donnent un poids plus important aux personnes et permettent de 
 ##proposition
 Un vote est pondéré du poids du votant. un vote + signifie que l'on ajoute le poids du votant au coefficient
 Le passage d'une proposition en débat, argument, justification ou lobby se déclenche par dépassement d'un coefficient et inversement une proposition peut être détruite parce qu'elle atteint 0.
+Un argument est associé a une justification obligatoirement, jusqu'à sa publication l'argument et la justification ont le même vote, puis après publication une justification évolue à part entière.
 
 coefficient de passage = 10 
-Le coefficient de passage est régulièrement recalculée en fonction du nombre d'utilisateurs et de l'activité du site moyen sur quelques jours glissants, les regles ne sont pas encore définies, on utilisera donc une constance à 10 pour commencer.
+Le coefficient de passage est régulièrement recalculée en fonction du nombre d'utilisateurs et de l'activité du site moyen sur 10 jours glissants.
+On utilisera une constance à 10 pour commencer.
+
 
 coefficient de creation = coefficient de passage divisé par 2
 
