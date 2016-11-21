@@ -26,8 +26,8 @@ Maximum = coefficient de création de proposition moins coefficient de publicati
 Le coefficient de l'utilisateur diminue automatiquement avec le temps d'inactivité, jusqu'à 1. Tous les 30 jours d'inactivité l'utilisateur perd un point de coefficient.
 
 ##exemple
-Un utilisateur A de coefficient 2 crée un argument.
+Un utilisateur A de coefficient 2 crée un argument avec sa justification.
 L'argument n'est pas encore publié et ne se trouve qu'au stade de proposition.
 Si le coefficient de création d'une proposition est 4 alors ici le coefficient initiale de la proposition sera 4+2 (coefficient de A) = 6.
-Si le coefficient de publication des arguments est 10 alors il suffit qu'une personne B ayant le coefficient 4 vote pour cette proposition pour qu'elle devienne un argument et soit publiée.
+Si le coefficient de publication des arguments est 10 alors il suffit qu'une personne B ayant le coefficient 4 vote pour cette proposition pour qu'elle devienne un argument et soit publiée avec sa justification.
 A l'inverse si plusieurs personnes votent négativement et que la proposition atteint le coefficient de 0 alors l'utilisateur A verra son coefficient personnel diminuer à 1.
