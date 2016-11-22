@@ -2,7 +2,7 @@
 Une personne peut consulter le site sans connexion (id & mot de passe), cependant on trace l'activité de l'utilisateur par son ip.
 L'interface hors connexion est la même que lorsque l'on est connecté.  
 Après consultation de 2 débats, on propose à l'utilisateur de participer au débat en ajoutant un argument. Il devra se connecter pour faire une proposition.  
-La première connexion est possible via la creation de compte classique avec un mail (à confirmer dans les 24h) et un mot de passe, ou par l’intermédiaire de facebook ou google.  
+La première connexion ou création de compte est possible via la méthode classique avec un mail (à confirmer dans les 24h) et un mot de passe, ou par l’intermédiaire de Facebook ou Google.  
 
 ## Utilisations ultérieurs
 La page d'accueil de l'utilisateur connecté contient l'historique des débats consultés, l'historique des modifications effectuées sur les débats consultés (si lieu d'être), l'historique des modifications du site, les débats les plus actifs.  
