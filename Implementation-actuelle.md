@@ -1,8 +1,8 @@
 
 ##Quelles technologies sont utilisées?
 Le site est écrit en php, html, css, et javascript avec le framework jquery
-Certaines actions sont réalisées depuis l'IHM en javascript (ajax) pour une meilleure réactivité des pages de liste.
-L'architecture du site suit le pattern model vue controler
+Certaines actions sont réalisées depuis l'IHM en javascript (ajax) pour une meilleure réactivité des pages de liste.  
+L'architecture du site suit le pattern model vue controler.  
 
 ##liste des dossiers
 *config contient le fichier de paramétrage de la base de donnée à modifier
