@@ -15,8 +15,10 @@ L'architecture du site suit le pattern model vue controler.
 
 ##Fonctionnalités déjà en place
 * Connexion
+* ajout de proposition
 * consultation des débats, arguments, propositions
 * Vote 
+* piste d'audit
 
 ##Fonctionnalités restant à implémentées
 * Gestion des mots de passes
